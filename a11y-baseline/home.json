@@ -1,0 +1,456 @@
+{
+  "page": "home",
+  "url": "https://the-internet.herokuapp.com/",
+  "knownViolations": [
+    {
+      "fingerprint": "color-contrast::a[href$=\"abtest\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"abtest\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"add_remove_elements/\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"add_remove_elements/\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"basic_auth\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"basic_auth\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"broken_images\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"broken_images\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"challenging_dom\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"challenging_dom\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"checkboxes\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"checkboxes\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"context_menu\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"context_menu\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"digest_auth\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"digest_auth\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"disappearing_elements\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"disappearing_elements\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"download_secure\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"download_secure\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"download\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"download\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"drag_and_drop\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"drag_and_drop\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"dropdown\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"dropdown\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"dynamic_content\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"dynamic_content\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"dynamic_controls\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"dynamic_controls\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"dynamic_loading\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"dynamic_loading\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"entry_ad\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"entry_ad\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"exit_intent\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"exit_intent\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"floating_menu\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"floating_menu\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"forgot_password\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"forgot_password\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"geolocation\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"geolocation\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"horizontal_slider\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"horizontal_slider\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"hovers\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"hovers\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"infinite_scroll\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"infinite_scroll\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"inputs\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"inputs\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"javascript_alerts\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"javascript_alerts\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"javascript_error\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"javascript_error\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"key_presses\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"key_presses\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"large\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"large\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"login\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"login\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"nested_frames\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"nested_frames\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"notification_message\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"notification_message\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"redirector\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"redirector\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"shadowdom\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"shadowdom\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"shifting_content\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"shifting_content\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"slow\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"slow\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"status_codes\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"status_codes\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"tables\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"tables\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"tinymce\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"tinymce\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"typos\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"typos\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"upload\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"upload\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[href$=\"windows\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[href$=\"windows\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[target=\"_blank\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[target=\"_blank\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::li:nth-child(22) > a[href$=\"frames\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "li:nth-child(22) > a[href$=\"frames\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::li:nth-child(28) > a[href$=\"menu\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "li:nth-child(28) > a[href$=\"menu\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    }
+  ]
+}

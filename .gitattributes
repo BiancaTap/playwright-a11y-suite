@@ -1,0 +1,6 @@
+# Normalize line endings: store text as LF in the repo, check out native on Windows.
+# Keeps the history clean for Linux CI and cross-platform contributors.
+* text=auto eol=lf
+
+# Lockfiles / generated JSON are text but should never be merged by hand.
+package-lock.json -diff

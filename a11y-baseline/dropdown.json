@@ -1,0 +1,26 @@
+{
+  "page": "dropdown",
+  "url": "https://the-internet.herokuapp.com/dropdown",
+  "knownViolations": [
+    {
+      "fingerprint": "color-contrast::a[target=\"_blank\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[target=\"_blank\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "select-name::#dropdown",
+      "id": "select-name",
+      "impact": "critical",
+      "target": "#dropdown",
+      "wcag": [
+        "WCAG 2.0 A",
+        "SC 4.1.2"
+      ]
+    }
+  ]
+}

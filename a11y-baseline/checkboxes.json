@@ -1,0 +1,36 @@
+{
+  "page": "checkboxes",
+  "url": "https://the-internet.herokuapp.com/checkboxes",
+  "knownViolations": [
+    {
+      "fingerprint": "color-contrast::a[target=\"_blank\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[target=\"_blank\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "label::input:nth-child(1)",
+      "id": "label",
+      "impact": "critical",
+      "target": "input:nth-child(1)",
+      "wcag": [
+        "WCAG 2.0 A",
+        "SC 4.1.2"
+      ]
+    },
+    {
+      "fingerprint": "label::input:nth-child(3)",
+      "id": "label",
+      "impact": "critical",
+      "target": "input:nth-child(3)",
+      "wcag": [
+        "WCAG 2.0 A",
+        "SC 4.1.2"
+      ]
+    }
+  ]
+}

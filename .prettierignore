@@ -1,0 +1,13 @@
+# Dependencies & lockfiles
+node_modules
+package-lock.json
+
+# Generated test artifacts
+reports
+playwright-report
+test-results
+blob-report
+
+# Machine-generated, deterministic JSON (written by the baseline generator via
+# JSON.stringify — formatting it with Prettier would churn against the writer)
+a11y-baseline

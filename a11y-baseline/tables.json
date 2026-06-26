@@ -1,0 +1,176 @@
+{
+  "page": "tables",
+  "url": "https://the-internet.herokuapp.com/tables",
+  "knownViolations": [
+    {
+      "fingerprint": "color-contrast::#table1 > tbody > tr:nth-child(1) > td:nth-child(6) > a[href$=\"#delete\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "#table1 > tbody > tr:nth-child(1) > td:nth-child(6) > a[href$=\"#delete\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::#table1 > tbody > tr:nth-child(1) > td:nth-child(6) > a[href$=\"#edit\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "#table1 > tbody > tr:nth-child(1) > td:nth-child(6) > a[href$=\"#edit\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::#table1 > tbody > tr:nth-child(2) > td:nth-child(6) > a[href$=\"#delete\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "#table1 > tbody > tr:nth-child(2) > td:nth-child(6) > a[href$=\"#delete\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::#table1 > tbody > tr:nth-child(2) > td:nth-child(6) > a[href$=\"#edit\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "#table1 > tbody > tr:nth-child(2) > td:nth-child(6) > a[href$=\"#edit\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::#table1 > tbody > tr:nth-child(3) > td:nth-child(6) > a[href$=\"#delete\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "#table1 > tbody > tr:nth-child(3) > td:nth-child(6) > a[href$=\"#delete\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::#table1 > tbody > tr:nth-child(3) > td:nth-child(6) > a[href$=\"#edit\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "#table1 > tbody > tr:nth-child(3) > td:nth-child(6) > a[href$=\"#edit\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::#table1 > tbody > tr:nth-child(4) > td:nth-child(6) > a[href$=\"#delete\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "#table1 > tbody > tr:nth-child(4) > td:nth-child(6) > a[href$=\"#delete\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::#table1 > tbody > tr:nth-child(4) > td:nth-child(6) > a[href$=\"#edit\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "#table1 > tbody > tr:nth-child(4) > td:nth-child(6) > a[href$=\"#edit\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::a[target=\"_blank\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[target=\"_blank\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::tr:nth-child(1) > .action > a[href$=\"#delete\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "tr:nth-child(1) > .action > a[href$=\"#delete\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::tr:nth-child(1) > .action > a[href$=\"#edit\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "tr:nth-child(1) > .action > a[href$=\"#edit\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::tr:nth-child(2) > .action > a[href$=\"#delete\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "tr:nth-child(2) > .action > a[href$=\"#delete\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::tr:nth-child(2) > .action > a[href$=\"#edit\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "tr:nth-child(2) > .action > a[href$=\"#edit\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::tr:nth-child(3) > .action > a[href$=\"#delete\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "tr:nth-child(3) > .action > a[href$=\"#delete\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::tr:nth-child(3) > .action > a[href$=\"#edit\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "tr:nth-child(3) > .action > a[href$=\"#edit\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::tr:nth-child(4) > .action > a[href$=\"#delete\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "tr:nth-child(4) > .action > a[href$=\"#delete\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "color-contrast::tr:nth-child(4) > .action > a[href$=\"#edit\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "tr:nth-child(4) > .action > a[href$=\"#edit\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    }
+  ]
+}

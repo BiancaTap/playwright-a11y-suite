@@ -1,0 +1,39 @@
+{
+  "name": "playwright-a11y-suite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated WCAG 2.2 AA accessibility suite for the-internet.herokuapp.com — axe-core static audit (baseline-gated) plus a behavioural keyboard-navigation audit, HTML reports, CI.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:axe": "playwright test accessibility.spec.ts",
+    "test:keyboard": "playwright test keyboard.spec.ts keyboard.contract.spec.ts",
+    "test:responsive": "playwright test responsive.spec.ts responsive.contract.spec.ts",
+    "baseline:update": "cross-env UPDATE_BASELINE=1 playwright test accessibility.spec.ts",
+    "report": "playwright show-report",
+    "report:a11y": "node -e \"console.log('Open reports/a11y/index.html (axe) and reports/a11y/keyboard/index.html (keyboard)')\"",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier --write \"**/*.{ts,json,md,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{ts,json,md,yml,yaml}\"",
+    "install:browsers": "playwright install --with-deps chromium"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.1",
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/parser": "^8.18.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.17.0",
+    "eslint-plugin-playwright": "^2.1.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.6.3"
+  }
+}

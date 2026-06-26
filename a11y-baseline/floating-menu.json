@@ -1,0 +1,16 @@
+{
+  "page": "floating-menu",
+  "url": "https://the-internet.herokuapp.com/floating_menu",
+  "knownViolations": [
+    {
+      "fingerprint": "color-contrast::a[target=\"_blank\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[target=\"_blank\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "page": "broken-images",
+  "url": "https://the-internet.herokuapp.com/broken_images",
+  "knownViolations": [
+    {
+      "fingerprint": "color-contrast::a[target=\"_blank\"]",
+      "id": "color-contrast",
+      "impact": "serious",
+      "target": "a[target=\"_blank\"]",
+      "wcag": [
+        "WCAG 2.0 AA",
+        "SC 1.4.3"
+      ]
+    },
+    {
+      "fingerprint": "image-alt::img[src$=\"asdf.jpg\"]",
+      "id": "image-alt",
+      "impact": "critical",
+      "target": "img[src$=\"asdf.jpg\"]",
+      "wcag": [
+        "WCAG 2.0 A",
+        "SC 1.1.1"
+      ]
+    },
+    {
+      "fingerprint": "image-alt::img[src$=\"avatar-blank.jpg\"]",
+      "id": "image-alt",
+      "impact": "critical",
+      "target": "img[src$=\"avatar-blank.jpg\"]",
+      "wcag": [
+        "WCAG 2.0 A",
+        "SC 1.1.1"
+      ]
+    },
+    {
+      "fingerprint": "image-alt::img[src$=\"hjkl.jpg\"]",
+      "id": "image-alt",
+      "impact": "critical",
+      "target": "img[src$=\"hjkl.jpg\"]",
+      "wcag": [
+        "WCAG 2.0 A",
+        "SC 1.1.1"
+      ]
+    }
+  ]
+}
